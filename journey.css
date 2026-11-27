@@ -19,3 +19,14 @@
   max-height:none;
   object-fit:contain;
 }
+
+/* African football: ongoing fieldwork and professional relationships. */
+.africa-section{padding-block:85px;border-bottom:1px solid var(--line)}
+.africa-heading{max-width:1000px;margin-bottom:45px}.africa-heading h2{max-width:950px}
+.africa-body{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.africa-portrait img{width:100%;height:auto}.africa-copy{max-width:690px}.africa-copy p:last-child{margin-bottom:0}
+.africa-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:45px;align-items:start}
+.africa-gallery img{width:100%;height:auto}.africa-section figcaption{font-size:14px}
+.africa-section figure a{display:block}.africa-section figure a:hover{opacity:.92}
+@media(min-width:781px) and (max-width:1100px){.header-inner{gap:18px}nav{gap:14px}.africa-body{gap:35px}}
+@media(max-width:780px){.africa-section{padding-block:50px}.africa-heading{margin-bottom:28px}.africa-heading h2{font-size:36px}.africa-body{grid-template-columns:1fr;gap:30px}.africa-portrait{max-width:440px;justify-self:center;width:100%}.africa-gallery{grid-template-columns:1fr;gap:28px;margin-top:32px}}

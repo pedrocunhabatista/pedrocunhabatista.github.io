@@ -1,4 +1,4 @@
-const CACHE = 'pedro-batista-live-20260912';
+const CACHE = 'pedro-batista-africa-20261127';
 const CORE = ['./', './index.html', './pt.html', './styles.css', './journey.css', './app.js', './manifest.webmanifest', './assets/images/icon.svg', './assets/photography/portrait.webp'];
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting())));
 self.addEventListener('activate', event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('pedro-batista-') && key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim())));
